@@ -1,0 +1,7 @@
+streamlit>=1.38
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+pymatgen>=2024.5
+spglib>=2.5
+scipy>=1.11
